@@ -1,0 +1,27 @@
+# Visual Components temporary files
+*.vcmx.bak
+*.vcmx~
+
+# Python bytecode (Python 2)
+*.pyc
+*.pyo
+__pycache__/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Local test output files
+*.txt
+!docs/*.txt
+!XML/readme.txt
+
+# Windows user-specific paths — don't commit these
+local_paths.py

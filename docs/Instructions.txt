@@ -1,0 +1,20 @@
+All the AddOns in this folder are for safety Configuration of Robots:
+
+- Copy all those files and paste it in the path: C:\Users\'Your_Account'\Documents\Visual Components\4.10\My Commands\Python 2
+
+- After loading the Visual Components software, you will find the AddOns in the Home Tab under the Safety Configuration Section of the Ribbon
+
+- IMPORTANT: Before using these AddOns, please disable the KUKA.Sim AddOn. These AddOns work only when the KUKA AddOn is disabled.
+
+Following is the list with folder names of the AddOns:-
+Axis Monitoring
+Brake Test
+CellConfiguration
+CommunicationParamters
+HardwareOptions
+Monitoring Spaces
+RobotPostProcessor
+Tools
+VelocityMonitoring
+XML
+XML-Safety_Configuration-ABB
