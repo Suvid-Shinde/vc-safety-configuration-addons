@@ -1,4 +1,4 @@
-# Visual Components — Safety Configuration AddOns
+# Visual Components — Robot Safety Configuration AddOns
 
 A collection of Python-based AddOns for **Visual Components (VC)** that enable comprehensive safety configuration of industrial robots directly from the VC ribbon interface.
 
